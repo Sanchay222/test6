@@ -17,7 +17,7 @@ class Task:
         return {
             "id": self.id,
             "description": self.description,
-            "status": self.status,
+            "status": self.status, 
             "created_date": self.created_date
         }
     
